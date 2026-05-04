@@ -1,0 +1,31 @@
+{
+  "$schema": "https://advancedcustomfields.com/schemas/json/main/block.json",
+  "apiVersion": 3,
+  "name": "demo-acf-block/basic-acf-demo",
+  "title": "ACF Demo Block",
+  "category": "widgets",
+  "icon": "welcome-learn-more",
+  "description": "A minimal teaching block registered with ACF Block API v3.",
+  "keywords": [
+    "acf",
+    "demo",
+    "teaching"
+  ],
+  "supports": {
+    "html": false
+  },
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php",
+    "blockVersion": 3
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "heading": "Example heading",
+        "body": "Example body text from block.json example data."
+      }
+    }
+  }
+}
